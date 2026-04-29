@@ -1,9 +1,42 @@
+# 系统文件
 .DS_Store
 **/.DS_Store
-**/__pycache__/
-*.pyc
+.vscode/
 .venv/
 
-# Large source/derived datasets are stored as compressed artifacts for GitHub upload
-01_资料库/household_power_consumption.txt
+# Python
+**/__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# 大文件和压缩文件
+*.gz
+*.zip
+*.tar
+
+# 开发临时文件
+*.tmp
+*.log
+.pytest_cache/
+
+# 旧的项目目录（已合并到 src/ docs/ scripts/ 等）
+# 保留以兼容，但新开发应使用根目录的 src/ 等标准目录
+00_项目管理/
+01_资料库/
+02_脚本工具/
+03_实施工作流/
+04_软硬件设计/
+05_集成联调/
+06_测试验收/
+07_运维迭代/
+08_竞赛交付/
+user_behavior_module/
+tools/
+
+# 大型数据集（使用 .gz 压缩版本）
 data/cleaned/household_power_consumption_cleaned.csv
+data/raw/household_power_consumption.txt
+data/raw/*.csv
