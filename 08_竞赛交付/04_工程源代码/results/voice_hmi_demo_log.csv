@@ -1,5 +1,0 @@
-turn,input,reply,strategy,scenario,soc_home,soc_ev
-1,小爱同学 切换到经济优先,已切换策略为经济优先,经济优先,A_weekday_commute,0.52,0.63
-2,小爱同学 当前家庭电池电量多少,当前家庭电池SOC为52.0%,经济优先,A_weekday_commute,0.52,0.63
-3,小爱同学 启动周末居家场景,已切换场景为B_weekend_home,经济优先,B_weekend_home,0.52,0.63
-4,小爱同学 当前电动车电量多少,当前电动车SOC为63.0%,经济优先,B_weekend_home,0.52,0.63
