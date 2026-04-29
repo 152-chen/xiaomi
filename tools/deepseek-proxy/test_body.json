@@ -1,0 +1,7 @@
+{
+  "model": "deepseek-chat",
+  "messages": [
+    {"role": "system", "content": "You are a helpful assistant."},
+    {"role": "user", "content": "请用一句话介绍你自己。"}
+  ]
+}

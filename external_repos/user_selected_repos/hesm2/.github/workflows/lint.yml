@@ -1,0 +1,34 @@
+name: "Lint the code"
+
+permissions:
+  contents: read
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron:  '0 5 * * 6'
+    
+jobs:
+  linting:
+    name: "Linting and Type Checking"
+    runs-on: "ubuntu-latest"
+    steps:
+        - name: "Checkout the repository"
+          uses: "actions/checkout@v6"
+
+        - name: "Set up Python"
+          uses: actions/setup-python@main
+          with:
+            python-version: "3.13"
+            cache: "pip"
+
+        - name: "Install requirements"
+          run: python3 -m pip install -r requirements_test.txt
+
+        - name: "Run Ruff"
+          run: python3 -m ruff check .
+        
+        - name: "Run MyPy"
+          run: python3 -m mypy .

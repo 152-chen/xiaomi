@@ -1,0 +1,17 @@
+﻿[ ] Xiaomi IoT developer account is available
+[ ] Enterprise group is created and members are set
+[ ] Product type and access mode are selected (Wi-Fi/BLE/BLE Mesh/Linux OT)
+[ ] Product Spec (properties/events/actions) is frozen
+[ ] MIoT standard model is selected for key devices (PV/storage/EV/appliances)
+[ ] HyperOS entry path is defined (cards/scenes/voice)
+[ ] openVela firmware baseline branch/tag is fixed
+[ ] Node.js is pinned to 14.21.3 and npm is available
+[ ] npm registry and dependency policy are confirmed (npm only, no cnpm)
+[ ] Virtual whole-home simulator scenario is prepared
+[ ] Algorithm input mapping is validated (power/SOC/tariff/environment)
+[ ] Algorithm output mapping is validated (storage/load/appliance/charger control)
+[ ] Automation strategy package is created and runnable
+[ ] Device online/offline log query path is tested
+[ ] Data dashboard permissions are granted
+[ ] Offline fallback behavior is verified
+[ ] Baseline vs algorithm comparison report is generated (energy/cost/stability)

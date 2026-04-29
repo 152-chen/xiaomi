@@ -1,0 +1,20 @@
+﻿{
+  "urn": "urn:miot-spec-v2:device:energy-gateway:0000A0XX:vendor:1",
+  "services": [
+    {
+      "siid": 2,
+      "description": "energy_state",
+      "properties": [
+        {"piid": 1, "name": "soc", "type": "float", "access": ["read", "notify"]},
+        {"piid": 2, "name": "power_w", "type": "int", "access": ["read", "notify"]},
+        {"piid": 3, "name": "mode", "type": "string", "access": ["read", "write", "notify"]}
+      ],
+      "actions": [
+        {"aiid": 1, "name": "set_mode", "in": [{"piid": 3}], "out": []}
+      ],
+      "events": [
+        {"eiid": 1, "name": "fault", "arguments": [{"piid": 2}]}
+      ]
+    }
+  ]
+}

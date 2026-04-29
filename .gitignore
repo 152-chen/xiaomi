@@ -1,0 +1,9 @@
+.DS_Store
+**/.DS_Store
+**/__pycache__/
+*.pyc
+.venv/
+
+# Large source/derived datasets are stored as compressed artifacts for GitHub upload
+01_资料库/household_power_consumption.txt
+data/cleaned/household_power_consumption_cleaned.csv
